@@ -1,4 +1,4 @@
-#About Me:
+# About Me:
 Hi, I'm Om Ingle 👋<br><br>I'm a B.Tech Information Technology graduate (2026) interested in building practical software solutions and exploring AI-powered applications.<br><br>💻 **About Me**<br>- Interested in Software Development, Backend Engineering, and Generative AI.<br>- Working with JavaScript, Java, Python, and Node.js.<br>- Exploring React, Express.js, MongoDB, and MySQL.<br>- Building projects involving REST APIs, AI integrations, and LLM-powered applications.<br><br>**Currently Building**<br>- NexQuery – An AI-powered natural language to SQL application.<br>- MeetMind – An AI-powered meeting assistant.<br><br>📌 Always learning, building, and turning ideas into working software.<br>
 
 
