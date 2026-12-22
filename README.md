@@ -1,15 +1,63 @@
-# About Me:
-Hi, I'm Om Ingle 👋<br><br>I'm a B.Tech Information Technology graduate (2026) interested in building practical software solutions and exploring AI-powered applications.<br><br>💻 **About Me**<br>- Interested in Software Development, Backend Engineering, and Generative AI.<br>- Working with JavaScript, Java, Python, and Node.js.<br>- Exploring React, Express.js, MongoDB, and MySQL.<br>- Building projects involving REST APIs, AI integrations, and LLM-powered applications.<br><br>**Currently Building**<br>- NexQuery – An AI-powered natural language to SQL application.<br>- MeetMind – An AI-powered meeting assistant.<br><br>📌 Always learning, building, and turning ideas into working software.<br>
+# Hi, I'm Om Ingle 👋
 
+**Software developer | Backend and Generative AI | B.Tech IT, 2026**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/omingle007) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:omingle007@gmail.com) 
+I build REST APIs, full-stack apps and AI-powered tools. I'm looking for an entry-level software developer, backend or full-stack role.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ombuilds&theme=github_dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=ombuilds&theme=github_dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ombuilds&theme=github_dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://om-ingle.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/omingle007)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/omingle007/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omingle007@gmail.com)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 Featured Projects
+
+### NexQuery: natural language to SQL
+Turns plain-English questions into SQL using the Google Gemini API and runs them on MySQL.
+- Allows only SELECT statements and enforces row limits
+- JWT authentication and saved query history
+
+**Stack:** Node.js, Express.js, React, MySQL, MongoDB
+
+[Live Demo](https://nexquery-alpha.vercel.app) · [Code](https://github.com/ombuilds/NexQuery)
+
+### ZeroClash: appointment booking
+Providers publish availability; customers book, reschedule or cancel.
+- Prevents double bookings with a MongoDB partial unique index
+- Time-zone-aware slots and 58 unit and integration tests
+
+**Stack:** TypeScript, Node.js, Express.js, MongoDB, React
+
+[Live Demo](https://zeroclash.onrender.com/) · [Code](https://github.com/ombuilds/zeroclash)
+
+## 🔨 Currently Building
+**MeetMind**, an AI-powered meeting assistant.
+
+## 💻 Tech Stack
+
+**Languages**<br>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=FFDD54)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+
+**Backend and Frontend**<br>
+![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=61DAFB)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+
+**Databases**<br>
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Testing and Tools**<br>
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+
+## 📊 GitHub Stats
+
+![GitHub stats](https://github-readme-stats.shion.dev/api?username=ombuilds&theme=github_dark&hide_border=true)
+![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=ombuilds&theme=github_dark&hide_border=true&layout=compact)
