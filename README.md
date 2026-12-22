@@ -57,7 +57,3 @@ Providers publish availability; customers book, reschedule or cancel.
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 
-## 📊 GitHub Stats
-
-![GitHub stats](https://github-readme-stats.shion.dev/api?username=ombuilds&theme=github_dark&hide_border=true)
-![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=ombuilds&theme=github_dark&hide_border=true&layout=compact)
